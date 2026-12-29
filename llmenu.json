@@ -1,19 +1,19 @@
 {
-    "version": "0.12.1",
+    "version": "0.12.2",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/schowave/llmenu/releases/download/v0.12.1/llmenu_0.12.1_windows_amd64.zip",
+            "url": "https://github.com/schowave/llmenu/releases/download/v0.12.2/llmenu_0.12.2_windows_amd64.zip",
             "bin": [
                 "llmenu.exe"
             ],
-            "hash": "0d87736434f85233b475d9d375fd82face8dd00e20904411c44a6516b4f07981"
+            "hash": "cc0a4273d594cb8f10c8240edf7f1ced22608eb99dd93e41d5225f8fe5ddf261"
         },
         "arm64": {
-            "url": "https://github.com/schowave/llmenu/releases/download/v0.12.1/llmenu_0.12.1_windows_arm64.zip",
+            "url": "https://github.com/schowave/llmenu/releases/download/v0.12.2/llmenu_0.12.2_windows_arm64.zip",
             "bin": [
                 "llmenu.exe"
             ],
-            "hash": "76bc5480035cd8f5f45dbfe615cfb002a1ff1c77bde0c2bdb4fa449cacbe79ca"
+            "hash": "71278c7ea4ffa751f0e6104bf2788cd87ef3938a0615fc57bb9c8c76b9ac056a"
         }
     },
     "homepage": "https://github.com/schowave/llmenu",
