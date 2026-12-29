@@ -1,5 +1,5 @@
 {
-    "version": "0.3.1",
+    "version": "0.4.0",
     "description": "Link picker: choose the Zen space, browser profile or browser for every link you click",
     "homepage": "https://schowave.github.io/browserdoor/",
     "license": "MIT",
@@ -9,12 +9,12 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/schowave/browserdoor/releases/download/windows-v0.3.1/browserdoor-0.3.1-windows-x64.zip",
-            "hash": "750bb6e7a35d29d1313c3f93c6e5c3516c152a87f99074d1fc3a1999b0060736"
+            "url": "https://github.com/schowave/browserdoor/releases/download/windows-v0.4.0/browserdoor-0.4.0-windows-x64.zip",
+            "hash": "c3843e5198ab2ba5a21cbb8d34165cbb652b1f9f2c1af4867ea6501833cbf7aa"
         },
         "arm64": {
-            "url": "https://github.com/schowave/browserdoor/releases/download/windows-v0.3.1/browserdoor-0.3.1-windows-arm64.zip",
-            "hash": "af0e5c23b96176ae0443defd55f046391bce884dd1185a2adf4deaa5b9f214f4"
+            "url": "https://github.com/schowave/browserdoor/releases/download/windows-v0.4.0/browserdoor-0.4.0-windows-arm64.zip",
+            "hash": "3e3ec102f5b1cfa782fdd80b38b09ef3bd2f79f2753e93abd31b2c975b75e131"
         }
     },
     "bin": "browserdoor.exe",
